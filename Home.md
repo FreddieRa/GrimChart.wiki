@@ -12,16 +12,16 @@ The second deals with the code behind it, and how that runs. This should be read
    - Modes
      - Adding Nodes
        - Types of Node
-     - Adding Inputs/Outputs (Connections)
+     - Adding Connections
      - Moving Nodes
      - Editing Nodes
      - Removing Connections
      - Removing Nodes
    - Other
      - Calculating
-     - Snapping to grid
-     - Saving nodes
-     - Saving image
+     - Snapping to Grid
+     - Saving Nodes
+     - Saving Images
 
  - How it Works
    - IN PROGRESS
