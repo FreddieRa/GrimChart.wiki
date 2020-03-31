@@ -16,6 +16,8 @@ We're then going to click where we want the node, and in the box that comes up, 
 
 The first part indicates the type of node we want, in this case `roll`. The next part indicates how many dice we want and of what type, and the last part is the name that will show up. 
 
+![Step 1](./Images/Step1.png)
+
 This order is what you would actually say if you were describing the roll, so should be fairly easy to remember.
 
 Next, we need to make sure that we're only hitting on 3+. So again in "Add Node" mode, we're going to click beneath the node we just added and type:
@@ -32,6 +34,8 @@ We're now going to link those two, to signify that the test should follow the ro
 
 In mode 2, click first on the `To hit` node, and then on the `IF Each` node. A green arrow should appear between them.
 
+![Step 2](./Images/Step2.png)
+
 If at any point you want to move nodes around, press "4" to enter "Move Node" mode, and click and drag a node. The arrows will move automatically.
 
 We're going to do the re-rolling at the end, so for now, go back into mode 1 and click beneath the `IF Each` node, and type:
@@ -44,11 +48,15 @@ Note that even for a single dice `1d6` is required instead of `d6`.
 
 We're going to do the same as last time and add a `TRUE` connection from the `IF Each` node to the `To wound` node. This time it should be clear why a `TRUE` node is required, since we're only rolling to wound if the dice was 3+.
 
+![Step 3](./Images/Step3.png)
+
 Next we'll add an identical test to the one before since we're wounding on 3's too. So make sure you're in mode 1, click beneath the previous node and type:
 
 `if each, >=, 3`
 
 And once again, add a `TRUE` connection from the `To wound` to the `IF Each` below it.
+
+![Step 4](./Images/Step4.png)
 
 Now we need to add in the armour save. This is a single roll for each wound taken, so again, in mode 1, click and type:
 
@@ -56,17 +64,23 @@ Now we need to add in the armour save. This is a single roll for each wound take
 
 Add a `TRUE` connection from the `IF Each` above to this node.
 
+![Step 5](./Images/Step5.png)
+
 We said before that the armour save was 5+, so we're going to click and type;
 
 `if each, >=, 5`
 
 Adding a `TRUE` connection from the `roll` node above.
 
+![Step 6](./Images/Step6.png)
+
 Now for something new. If the armour save fails, we're going to do 1 damage. So add a node and type:
 
 `damage, 1`
 
 This only happens if the armour save fails, so go into mode 3 to add a `FALSE` connection from the `IF Each` to the `Damage` node in exactly the same was as a `TRUE` node. Click on the "from" node and then the "to" node.
+
+![Step 7](./Images/Step7.png)
 
 Finally (before adding the re-roll) we want to be able to see the *average* damage that we would be doing from all of our initial shots.
 
@@ -78,8 +92,12 @@ Nothing will show in this node for now, that's fine.
 
 Add a `TRUE` connection from the `Damage` node to the `Result` node.
 
+![Step 8](./Images/Step8.png)
+
 What we have now is a perfectly valid sequence. It has a number of rolls and conditions, ending in a damage and result node.
 
 As such, you can press "0" or click the "Calculate" button in the top left. If you've done everything correctly, the probabilities should all appear coming off the `IF Each` nodes, and `Result` node should read: 
 
-`Result: 3.46;`
+`Result: 2.96;`
+
+![Step 9](./Images/Step9.png)
