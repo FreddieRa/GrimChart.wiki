@@ -4,11 +4,12 @@ This is the main page for the project.
 
 This wiki is split into two parts: How to Use, and How it Works.
 
-The first of these deals with, unsurprisingly, using GrimChart itself. How to get the most out of it, how to structure rolls, etc.
+The first of these deals with, unsurprisingly, using GrimChart itself. How to get the most out of it, how to structure rolls, etc. Click on "Getting Started" to begin.
 
 The second deals with the code behind it, and how that runs. This should be read if you're intending to modify the code or submit a pull request.
 
  - How to Use
+   - Getting Started
    - Modes
      - Adding Nodes
        - Types of Node
