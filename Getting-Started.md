@@ -16,9 +16,10 @@ We're then going to click where we want the node, and in the box that comes up, 
 
 The first part indicates the type of node we want, in this case `roll`. The next part indicates how many dice we want and of what type, and the last part is the name that will show up. 
 
+This order is what you would actually say if you were describing the roll, so should be fairly easy to remember.
+
 ![Step 1](./Images/Step1.png)
 
-This order is what you would actually say if you were describing the roll, so should be fairly easy to remember.
 
 Next, we need to make sure that we're only hitting on 3+. So again in "Add Node" mode, we're going to click beneath the node we just added and type:
 
