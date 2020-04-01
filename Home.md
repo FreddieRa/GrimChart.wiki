@@ -9,7 +9,7 @@ The first of these deals with, unsurprisingly, using GrimChart itself. How to ge
 The second deals with the code behind it, and how that runs. This should be read if you're intending to modify the code or submit a pull request.
 
  - How to Use
-   - Getting Started
+   - [Getting Started](https://github.com/FreddieRa/GrimChart/wiki/Getting-Started)
    - Modes
      - Adding Nodes
        - Types of Node

@@ -8,6 +8,20 @@ We're going to be implementing the roll that you get when clicking on "Load Exam
 10 Shots at BS 3+, re-rolling 1's, wounding on 3's, against a 5+ armour save.
 ```
 
+- [Getting Started](#getting-started)
+  - [To Hit](#to-hit)
+  - [Creating Conditions (IF nodes)](#creating-conditions-if-nodes)
+  - [Adding Connections](#adding-connections)
+  - [Moving Nodes](#moving-nodes)
+  - [To Wound](#to-wound)
+  - [Armour Save](#armour-save)
+  - [Damage](#damage)
+  - [Result](#result)
+  - [Calculating](#calculating)
+  - [Re-rolling](#re-rolling)
+
+## To Hit
+
 Starting from the beginning, we need the node that begins it all: the roll. Make sure you're in "Add Node" mode by pressing 1 (this can be seen in the top left corner).
 
 We're then going to click where we want the node, and in the box that comes up, type:
@@ -20,6 +34,7 @@ This order is what you would actually say if you were describing the roll, so sh
 
 ![Step 1](./Images/Step1.png)
 
+## Creating Conditions (IF nodes)
 
 Next, we need to make sure that we're only hitting on 3+. So again in "Add Node" mode, we're going to click beneath the node we just added and type:
 
@@ -31,13 +46,19 @@ Next it's the operator that we're using. 3+ means greater than or equal to 3, so
 
 The final bit is the number we're testing against, in this case 3.
 
+## Adding Connections
+
 We're now going to link those two, to signify that the test should follow the roll. This is done by being in mode 2 (simply press the "2" key), "Add TRUE connection". This will make more sense in a little bit, but when we just want to link nodes, we'll use the `TRUE` connection.
 
 In mode 2, click first on the `To hit` node, and then on the `IF Each` node. A green arrow should appear between them.
 
 ![Step 2](./Images/Step2.png)
 
+## Moving Nodes
+
 If at any point you want to move nodes around, press "4" to enter "Move Node" mode, and click and drag a node. The arrows will move automatically.
+
+## To Wound
 
 We're going to do the re-rolling at the end, so for now, go back into mode 1 and click beneath the `IF Each` node, and type:
 
@@ -59,6 +80,8 @@ And once again, add a `TRUE` connection from the `To wound` to the `IF Each` bel
 
 ![Step 4](./Images/Step4.png)
 
+## Armour Save
+
 Now we need to add in the armour save. This is a single roll for each wound taken, so again, in mode 1, click and type:
 
 `roll, 1d6, Armour save`
@@ -75,6 +98,8 @@ Adding a `TRUE` connection from the `roll` node above.
 
 ![Step 6](./Images/Step6.png)
 
+## Damage
+
 Now for something new. If the armour save fails, we're going to do 1 damage. So add a node and type:
 
 `damage, 1`
@@ -82,6 +107,8 @@ Now for something new. If the armour save fails, we're going to do 1 damage. So 
 This only happens if the armour save fails, so go into mode 3 to add a `FALSE` connection from the `IF Each` to the `Damage` node in exactly the same was as a `TRUE` node. Click on the "from" node and then the "to" node.
 
 ![Step 7](./Images/Step7.png)
+
+## Result
 
 Finally (before adding the re-roll) we want to be able to see the *average* damage that we would be doing from all of our initial shots.
 
@@ -95,6 +122,8 @@ Add a `TRUE` connection from the `Damage` node to the `Result` node.
 
 ![Step 8](./Images/Step8.png)
 
+## Calculating
+
 What we have now is a perfectly valid sequence. It has a number of rolls and conditions, ending in a damage and result node.
 
 As such, you can press "0" or click the "Calculate" button in the top left. If you've done everything correctly, the probabilities should all appear coming off the `IF Each` nodes, and `Result` node should read: 
@@ -102,3 +131,19 @@ As such, you can press "0" or click the "Calculate" button in the top left. If y
 `Result: 2.96;`
 
 ![Step 9](./Images/Step9.png)
+
+## Re-rolling
+
+It's now time to add in the re-rolling 1's to hit. When this is done we can compare with what we got in the step before to see how much of a difference this really makes.
+
+First we need to go back up to the initial `IF Each` node after the hit roll, and add a new `IF Each` to follow on. Type:
+
+`if each, =, 1`
+
+(To the programmers: I'm sorry it's not "==")
+
+We're going to connect this with a `FALSE` connection from the first `>= 3` node, since for it to be equal to 1, it must be less than 3.
+
+Since it is a re-roll after all, we then need the roll itself, so add a new node and type:
+
+`roll, 1d6, To hit`
