@@ -21,8 +21,8 @@ The second deals with the code behind it, and how that runs. This should be read
    - Other
      - [Calculating](https://github.com/FreddieRa/GrimChart/wiki/Calculating)
      - [Snapping to Grid](https://github.com/FreddieRa/GrimChart/wiki/Snapping-to-Grid)
-     - Saving Nodes
-     - Saving Images
+     - [Saving Nodes](https://github.com/FreddieRa/GrimChart/wiki/Saving-Nodes)
+     - [Saving Images](https://github.com/FreddieRa/GrimChart/wiki/Saving-Images)
 
  - How it Works
    - IN PROGRESS
