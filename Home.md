@@ -20,7 +20,7 @@ The second deals with the code behind it, and how that runs. This should be read
      - [Removing Nodes](https://github.com/FreddieRa/GrimChart/wiki/Removing-Nodes)
    - Other
      - [Calculating](https://github.com/FreddieRa/GrimChart/wiki/Calculating)
-     - Snapping to Grid
+     - [Snapping to Grid](https://github.com/FreddieRa/GrimChart/wiki/Snapping-to-Grid)
      - Saving Nodes
      - Saving Images
 
