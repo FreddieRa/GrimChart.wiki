@@ -37,7 +37,7 @@ Note: The "if" when creating is not actually required, it just helps readability
 
 The reason these can be chained is so you can reduce the number of nodes required. For example, if you're dealing with a spell that passes on a 5, but does more damage on an 8, it would look like:
 
-![Example](/Images/IfEachExample.png)
+![Example](https://raw.githubusercontent.com/wiki/FreddieRa/GrimChart/Images/IfEachExample.png)
 
 This works because the `FALSE` output from 8 comes after the `TRUE` output from 5, so it must be greater than 5, but less than 8. If you are doing this chaining, you must not use an opposite operator. So `>=` followed by `>=` is fine, or even `>` followed by `=`, but you can't do `>` followed by `<`. If you want this effect, use `>` followed by `>=` and take the `FALSE` output.
 
