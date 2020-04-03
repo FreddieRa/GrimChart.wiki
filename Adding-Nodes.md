@@ -1,6 +1,6 @@
 This is the first mode where nodes are added. To read more about the types of nodes and options that there are, visit [Types of Node](https://github.com/FreddieRa/GrimChart/wiki/Types-of-Node).
 
-- After clicking, a box will come up. Type what you see highlighed.
+- After clicking, a box will come up. Type what you see highlighted.
 - Roll: `roll, XdX, [Name]`
 	 - e.g. "roll, 5d6, To Hit"
 - IF Total: `if total, [Operator], [Target]`
