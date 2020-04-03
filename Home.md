@@ -10,8 +10,8 @@ The second deals with the code behind it, and how that runs. This should be read
 
  - How to Use
    - [Getting Started](https://github.com/FreddieRa/GrimChart/wiki/Getting-Started)
-   - Modes
-     - Adding Nodes
+   - [Modes](https://github.com/FreddieRa/GrimChart/wiki/Modes)
+     - [Adding Nodes](https://github.com/FreddieRa/GrimChart/wiki/Adding-Nodes)
        - Types of Node
      - Adding Connections
      - Moving Nodes
