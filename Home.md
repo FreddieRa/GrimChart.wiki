@@ -12,14 +12,14 @@ The second deals with the code behind it, and how that runs. This should be read
    - [Getting Started](https://github.com/FreddieRa/GrimChart/wiki/Getting-Started)
    - [Modes](https://github.com/FreddieRa/GrimChart/wiki/Modes)
      - [Adding Nodes](https://github.com/FreddieRa/GrimChart/wiki/Adding-Nodes)
-       - Types of Node
-     - Adding Connections
-     - Moving Nodes
-     - Editing Nodes
-     - Removing Connections
-     - Removing Nodes
+       - [Types of Node](https://github.com/FreddieRa/GrimChart/wiki/Types-of-Node)
+     - [Adding Connections](https://github.com/FreddieRa/GrimChart/wiki/Adding-Connections)
+     - [Moving Nodes](https://github.com/FreddieRa/GrimChart/wiki/Moving-Nodes)
+     - [Editing Nodes](https://github.com/FreddieRa/GrimChart/wiki/Editing-Nodes)
+     - [Removing Connections](https://github.com/FreddieRa/GrimChart/wiki/Removing-Connections)
+     - [Removing Nodes](https://github.com/FreddieRa/GrimChart/wiki/Removing-Nodes)
    - Other
-     - Calculating
+     - [Calculating](https://github.com/FreddieRa/GrimChart/wiki/Calculating)
      - Snapping to Grid
      - Saving Nodes
      - Saving Images
