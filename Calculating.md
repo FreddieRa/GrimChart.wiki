@@ -14,10 +14,10 @@ In the second case, the re-roll is never actually applied, since there is no con
 
 
 ## First Case
-![Necessary Branch](/Images/NecessaryBranch.png)
+![Necessary Branch](./Images/NecessaryBranch.png)
 
 ## Second Case
 
-![Unnecessary Branch](/Images/UnneccesaryBranch.png)
+![Unnecessary Branch](./Images/UnneccesaryBranch.png)
 
 
