@@ -17,19 +17,19 @@ The editing menus for all of the different nodes can be seen below:
 
 # Roll
 
-![Roll Edit](/Images/RollEdit.png)
+![Roll Edit](./Images/RollEdit.png)
 
 # IF Each
 
-![IF Each Edit](/Images/IFEachEdit.png)
+![IF Each Edit](./Images/IFEachEdit.png)
 
 # IF Total
 
-![IF Total Edit](/Images/IFTotalEdit.png)
+![IF Total Edit](./Images/IFTotalEdit.png)
 
 # Damage
 
-![Damage Edit](/Images/DamageEdit.png)
+![Damage Edit](./Images/DamageEdit.png)
 
 # Result
 
