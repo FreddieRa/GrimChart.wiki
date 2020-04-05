@@ -10,3 +10,4 @@ These modes are:
 5. [Edit Nodes](https://github.com/FreddieRa/GrimChart/wiki/Editing-Nodes)
 6. [Remove Connections](https://github.com/FreddieRa/GrimChart/wiki/Removing-Connections)
 7. [Remove Nodes](https://github.com/FreddieRa/GrimChart/wiki/Removing-Nodes)
+8. [Duplicating Nodes](https://github.com/FreddieRa/GrimChart/wiki/Duplicating-Nodes)

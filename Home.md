@@ -10,17 +10,18 @@ The second deals with the code behind it, and how that runs. This should be read
 
  - How to Use
    - [Getting Started](https://github.com/FreddieRa/GrimChart/wiki/Getting-Started)
-   - [Modes](https://github.com/FreddieRa/GrimChart/wiki/Modes)
-     - [Adding Nodes](https://github.com/FreddieRa/GrimChart/wiki/Adding-Nodes)
-       - [Types of Node](https://github.com/FreddieRa/GrimChart/wiki/Types-of-Node)
-     - [Adding Connections](https://github.com/FreddieRa/GrimChart/wiki/Adding-Connections)
-     - [Moving Nodes](https://github.com/FreddieRa/GrimChart/wiki/Moving-Nodes)
-     - [Editing Nodes](https://github.com/FreddieRa/GrimChart/wiki/Editing-Nodes)
-     - [Removing Connections](https://github.com/FreddieRa/GrimChart/wiki/Removing-Connections)
-     - [Removing Nodes](https://github.com/FreddieRa/GrimChart/wiki/Removing-Nodes)
+   - [Modes](https://github.com/FreddieRa/GrimChart/wiki/Modes) `Number`
+      - [Adding Nodes](https://github.com/FreddieRa/GrimChart/wiki/Adding-Nodes) `1`
+          - [Types of Node](https://github.com/FreddieRa/GrimChart/wiki/Types-of-Node)
+     - [Adding Connections](https://github.com/FreddieRa/GrimChart/wiki/Adding-Connections) `2 & 3`
+     - [Moving Nodes](https://github.com/FreddieRa/GrimChart/wiki/Moving-Nodes) `4`
+     - [Editing Nodes](https://github.com/FreddieRa/GrimChart/wiki/Editing-Nodes) `5`
+     - [Removing Connections](https://github.com/FreddieRa/GrimChart/wiki/Removing-Connections) `6`
+     - [Removing Nodes](https://github.com/FreddieRa/GrimChart/wiki/Removing-Nodes) `7`
+     - [Duplicating Nodes](https://github.com/FreddieRa/GrimChart/wiki/Duplicating-Nodes) `8`
    - Other
-     - [Calculating](https://github.com/FreddieRa/GrimChart/wiki/Calculating)
-     - [Snapping to Grid](https://github.com/FreddieRa/GrimChart/wiki/Snapping-to-Grid)
+     - [Snapping to Grid](https://github.com/FreddieRa/GrimChart/wiki/Snapping-to-Grid) `9`
+     - [Calculating](https://github.com/FreddieRa/GrimChart/wiki/Calculating) `0`
      - [Saving Nodes](https://github.com/FreddieRa/GrimChart/wiki/Saving-Nodes)
      - [Saving Images](https://github.com/FreddieRa/GrimChart/wiki/Saving-Images)
 
