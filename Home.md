@@ -18,7 +18,6 @@ The second deals with the code behind it, and how that runs. This should be read
      - [Editing Nodes](https://github.com/FreddieRa/GrimChart/wiki/Editing-Nodes) `5`
      - [Removing Connections](https://github.com/FreddieRa/GrimChart/wiki/Removing-Connections) `6`
      - [Removing Nodes](https://github.com/FreddieRa/GrimChart/wiki/Removing-Nodes) `7`
-     - [Duplicating Nodes](https://github.com/FreddieRa/GrimChart/wiki/Duplicating-Nodes) `8`
    - Other
      - [Snapping to Grid](https://github.com/FreddieRa/GrimChart/wiki/Snapping-to-Grid) `9`
      - [Calculating](https://github.com/FreddieRa/GrimChart/wiki/Calculating) `0`
